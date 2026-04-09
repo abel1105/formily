@@ -1,0 +1,40 @@
+{
+  "name": "central-form-service",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "mongoose": "^8.3.0",
+    "@formily/react": "^2.3.0",
+    "@formily/antd-v5": "^1.1.0",
+    "@designable/react": "^0.4.0",
+    "@designable/core": "^0.4.0",
+    "@designable/formily-transformer": "^0.4.0",
+    "@designable/formily-antd": "^0.4.0",
+    "@designable/react-settings-form": "^0.4.0",
+    "lodash": "^4.17.21",
+    "next-i18next": "^14.1.0",
+    "i18next": "^23.11.0",
+    "swr": "^2.2.5",
+    "jose": "^5.2.0",
+    "antd": "^5.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/lodash": "^4.17.0",
+    "typescript": "^5.4.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0"
+  }
+}
